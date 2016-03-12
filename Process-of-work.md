@@ -1,4 +1,9 @@
-In order to keep product evolution organised it is nice to have in place a process of work. Therefore a board in waffle was created to organize issues and have an idea of work-in-progress status.
+### Why should we follow a workflow?
+In order to keep product evolution organised it is nice to have in place a process of work. Therefore a [board in waffle](https://waffle.io/luismizutani/CaronaBoard) was created to organize issues and have an idea of work-in-progress status.
+
+### How the workflow is organised?
+
+You can find the workflow here: [CaronaBoard's Kanban Wall](https://waffle.io/luismizutani/CaronaBoard)
 
 The cards will basically be created in as an issue, and will have to go through different stages. They are:
 
