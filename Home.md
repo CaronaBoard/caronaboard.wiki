@@ -1,4 +1,4 @@
-Welcome to CaronaBoard Wiki
+### Welcome to CaronaBoard Wiki!
 
 Here you will find content related to product development. Suggested topics are:
 
@@ -10,6 +10,7 @@ Here you will find content related to product development. Suggested topics are:
 I hope contributors can contribute to the knowledge base o CaronaBoard.
 
 ### Find out more about the overall concept of the CaronaBoard:
+
 
 
 ### Read the guidelines to contribute to CaronaBoard with your work:
