@@ -8,3 +8,4 @@ The cards will basically be created in as an issue, and will have to go through 
 4. In QA - issues being tested, at this stage we can also think about reviewing the coverage tests we have in place, so we 5. can improve test coverage and app reliability
 6. Waiting Deploy - things already developed, tested and just waiting to me merged with application master trunk
 
+The idea is that everyone can create new card (issues) but we should talk to each other in order to prioritise issues and start doing work. Myself (Luis Mizutani) will be the Product Owner, but everyone is welcome to make suggestions and include information.
