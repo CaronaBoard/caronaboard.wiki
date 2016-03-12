@@ -1,13 +1,13 @@
-What is CaronaBoard?
+## What is CaronaBoard?
 
 CaronaBoard is an open source project, with the goal of creating a way to optimize the use of cars in cities, contributing to reduce local traffic, reduce use of fossil fuel, and help people to connect to its friends and colleagues.
 
 Different than other products such as [BlablaCar](http://www.blablacar.com), CaronaBoard aim is to remain free! We develop the idea based on the principle of friendship and comradery and that you would spend the same fuel and money if you go alone, so in our view its is a matter of friendship to offer ride to your friends and colleagues. If they want to give the rider a contribution it is up to them, and the tool won't be designed to make money out from it.
 
-History
+## History
 
 CaronaBoard started as an initiative created by Luis Mizutani based on a very simple idea.
 
 Why people have to go alone in their cars? 
 
-Luis is not totally against the use of cars, because some people really have needs, but he always thought that a car with a single person is not a smart use of resources. With that idea in mind he started to offer ride to people at work and realize that in every workplace there is many people using cars, and many people going to the sames places (from work to home and the other way around). S
+Luis is not totally against the use of cars, because some people really have needs, but he always thought that a car with a single person is not a smart use of resources. With that idea in mind he started to offer ride to people at work and realize that in every workplace there is many people using cars, and many people going to the sames places (from work to home and the other way around).
