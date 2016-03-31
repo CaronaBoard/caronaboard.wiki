@@ -10,4 +10,4 @@ CaronaBoard started as an initiative created by Luis Mizutani based on a very si
 
 **Why people have to go alone in their cars?** 
 
-Luis is not totally against the use of cars, because some people really have specific needs. However he always thought that a car with a single person is not a smart use of resources. With that idea in mind he started to offer ride to people at work and realize that in every workplace there is many people using cars, and many people going to the same places (from work to home and the other way around).
+Ideally it would be more sustainable if no cars were used. However we cannot be completely against the use of cars. Some people really have specific needs. However it is logic to think that a car with a single person is not a smart use of resources. With that idea in mind, Luis though started to offer ride to people at work and realize that in every workplace there is many people using cars, and many without cars going to the same places (from work to home and the other way around). So CaronaBoard started as a way to connect this two group of people.
