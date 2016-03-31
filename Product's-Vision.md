@@ -9,18 +9,18 @@ Below some core value propositions to guide product evolution:
 
 ## Product Evolution
 
-MVP 1
+#MVP 1
 The product started very simple with a board in the wall where people could give visibility to other people about their offer or need. The board was divided in 2 sections one with people advertising where they were going by car, and another section where people would advertise where they would like to go getting a ride. 
 
 
-At this version we wanted to validate:
+**At this version we wanted to validate:
 
 1) if there were really a good amount of people that could benefit from that
-2) if people would offer ride.
+2) if people would offer ride.**
 
 Both hypothesis were validated due to the high number of post its at the board a few weeks after its creation.
 
-User's feedback: 9 people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
+**User's feedback:** 9 people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
 
 MVP 2
 We improve organisation of information on the same board by creating the concept of routes. We physically organised the board the offers and requests by line. Each lines stood for a given address or region (suburb) this way ride takers and donators could see each other physically grouped. The hypothesis here was:
