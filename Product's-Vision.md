@@ -1,4 +1,4 @@
-## Value proposition:
+# Value proposition:
 
 Below some core value propositions to guide product evolution:
 
@@ -7,9 +7,9 @@ Below some core value propositions to guide product evolution:
 3. **Communities:** the product will evolve to the idea of communities, so people can create a community for its workplace, or a group of friends. This will ensure you do not risk to get/give ride to someone you do not know or someone that can offer risk, specially in the current world where there is a lot of violence, prejudice and sexism. The idea is that in the future group administrator could allow people to join group or ban other members.
 4. **Collaboration:** CaronaBoard idea is to be a collaborative project. Your ideas and contributions are welcome.
 
-## Product Evolution
+# Product Evolution
 
-#MVP 1
+##MVP 1
 The product started very simple with a board in the wall where people could give visibility to other people about their offer or need. The board was divided in 2 sections one with people advertising where they were going by car, and another section where people would advertise where they would like to go getting a ride. 
 
 
