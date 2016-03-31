@@ -32,7 +32,7 @@ We improve organisation of information on the same board by creating the concept
 
 We sort of validate that, because people said that now it was better to see, but the number of users did not increased drastically. However we got more people giving feedback and we could get valuable information.
 
-User's feedback: Nine (9) people used the board, but other stated: "I simply forget to see the board."
+**User's feedback:** Nine (9) people used the board, but other stated: "I simply forget to see the board."
 
 ## MVP 3 - Current version
 This was the first version available on the web and the user group is still limited number of people. This product is a very simple and raw mashup using HTML, CSS and a bunch of google forms that were edited to send mails and save data on google docs. You can have a better understanding of the information flow by accessing the section that explain the current working logic of the app: https://github.com/luismizutani/CaronaBoard/wiki/Current-MVP-(version-3)
