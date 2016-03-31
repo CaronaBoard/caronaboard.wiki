@@ -27,8 +27,8 @@ We improve organisation of information on the same board by creating the concept
 
 **The hypothesis here were:**
 
-1. The concept of route is intuitive to people**
-2. Visual information can improve usage**
+1. The concept of route is intuitive to people
+2. Visual information can improve usage
 
 We sort of validate that, because people said that now it was better to see, but the number of users did not increased drastically. However we got more people giving feedback and we could get valuable information.
 
