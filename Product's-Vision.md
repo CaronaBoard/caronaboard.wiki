@@ -1,4 +1,4 @@
-## Product vision:
+## Value proposition:
 
 Below some ideas about the concept of CaronaBoard:
 
