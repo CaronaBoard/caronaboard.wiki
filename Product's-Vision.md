@@ -38,7 +38,7 @@ User's feedback: I simply forget to see the board.
 
 **This digital version was created to validate 2 assumptions:**
 
-1. If people are reminded they will use more.**
-2. Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.**
+1. If people are reminded they will use more.
+2. Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.
 
 So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. **After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!**
