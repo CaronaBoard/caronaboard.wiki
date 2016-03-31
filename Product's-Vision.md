@@ -15,8 +15,8 @@ The product started very simple with a board in the wall where people could give
 
 **At this version we wanted to validate:**
 
-**1) if there were really a good amount of people that could benefit from that**
-**2) if people would offer ride.**
+1. if there were really a good amount of people that could benefit from that
+2. if people would offer ride.**
 
 Both hypothesis were validated due to the high number of post its at the board a few weeks after its creation.
 
@@ -27,8 +27,8 @@ We improve organisation of information on the same board by creating the concept
 
 **The hypothesis here were:**
 
-**1) The concept of route is intuitive to people**
-**2) Visual information can improve usage**
+1. The concept of route is intuitive to people**
+2. Visual information can improve usage**
 
 We sort of validate that, because people said that now it was better to see, but the number of users did not increased drastically. However we got more people giving feedback and we could get valuable information.
 
@@ -38,7 +38,7 @@ User's feedback: I simply forget to see the board.
 
 **This digital version was created to validate 2 assumptions:**
 
-**1) If people are reminded they will use more.**
-**2) Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.**
+1. If people are reminded they will use more.**
+2. Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.**
 
 So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. **After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!**
