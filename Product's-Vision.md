@@ -20,7 +20,7 @@ The product started very simple with a board in the wall where people could give
 
 Both hypothesis were validated due to the high number of post its at the board a few weeks after its creation.
 
-**User's feedback:** Nine people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
+**User's feedback:** Four (4) people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
 
 ## MVP 2
 We improve organisation of information on the same board by creating the concept of routes. We physically organised the board the offers and requests by line. Each lines stood for a given address or region (suburb) this way ride takers and donators could see each other physically grouped. 
@@ -32,7 +32,7 @@ We improve organisation of information on the same board by creating the concept
 
 We sort of validate that, because people said that now it was better to see, but the number of users did not increased drastically. However we got more people giving feedback and we could get valuable information.
 
-User's feedback: I simply forget to see the board.
+User's feedback: Nine (9) people used the board, but other stated: "I simply forget to see the board."
 
 ## MVP 3 - Current version
 This was the first version available on the web and the user group is still limited number of people. This product is a very simple and raw mashup using HTML, CSS and a bunch of google forms that were edited to send mails and save data on google docs. You can have a better understanding of the information flow by accessing the section that explain the current working logic of the app: https://github.com/luismizutani/CaronaBoard/wiki/Current-MVP-(version-3)
