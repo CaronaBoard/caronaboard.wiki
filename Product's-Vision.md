@@ -16,7 +16,7 @@ The product started very simple with a board in the wall where people could give
 **At this version we wanted to validate:**
 
 1. if there were really a good amount of people that could benefit from that
-2. if people would offer ride.**
+2. if people would offer ride.
 
 Both hypothesis were validated due to the high number of post its at the board a few weeks after its creation.
 
