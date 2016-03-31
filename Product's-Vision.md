@@ -35,6 +35,7 @@ We sort of validate that, because people said that now it was better to see, but
 User's feedback: I simply forget to see the board.
 
 ## MVP 3 - Current version
+This was the first version available on the web and the user group is still limited number of people. This product is a very simple and raw mashup using HTML, CSS and a bunch of google forms that were edited to send mails and save data on google docs. You can have a better understanding of the information flow and working logic accessing the 
 
 **This digital version was created to validate 2 assumptions:**
 
