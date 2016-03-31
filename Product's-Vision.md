@@ -1,6 +1,6 @@
 ## Value proposition:
 
-Below some ideas about the concept of CaronaBoard:
+Below some core value propositions to guide product evolution:
 
 1. **Free tool:** CaronaBoard will be free, meaning that it won't be used to make money or provide tools for people make money
 2. **Connect people:** the idea is simple, CaronaBoard has to allow people to easy communicate and get ride to each other.
