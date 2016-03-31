@@ -6,4 +6,4 @@
 
 # Main problems identified so far:
 
-Not sustainable manual workload: currently whenever a new person register her/himself as a ride donator (I will call them drivers from now on), I have to manually insert them into the tool and create all backstage set up (google form, scripts to send mail etc). The idea is that this can be automatised.
+**Not sustainable manual workload:** currently whenever a new person register her/himself as a ride donator (I will call them drivers from now on), I have to manually insert them into the tool and create all backstage set up (google form, scripts to send mail etc). The idea is that this can be automatised.
