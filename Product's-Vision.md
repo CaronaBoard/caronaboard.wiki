@@ -35,7 +35,7 @@ We sort of validate that, because people said that now it was better to see, but
 **User's feedback:** Nine (9) people used the board, but other stated: "I simply forget to see the board."
 
 ## MVP 3 - Current version
-This was the first version available on the web and the user group is still limited number of people. This product is a very simple and raw mashup using HTML, CSS and a bunch of google forms that were edited to send mails and save data on google docs. You can have a better understanding of the information flow by accessing the section that explain the current working logic of the app: https://github.com/luismizutani/CaronaBoard/wiki/Current-MVP-(version-3)
+This was the first version available on the web and the user group is still limited number of people. This product is a very simple and raw mashup using HTML, CSS and a bunch of google forms that were edited to send mails and save data on google docs. You can have a better understanding of the information flow by accessing the section that explain the current working logic of the app: https://github.com/luismizutani/CaronaBoard/wiki/MVP3's---Information-workflow
 
 **This digital version was created to validate 2 assumptions:**
 
@@ -43,3 +43,8 @@ This was the first version available on the web and the user group is still limi
 2. Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.
 
 So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. **After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!**
+
+#MVP 4 - Project just starting
+Now that we validate the value proposition, usage, and got some feedback to guide product's evolution it is time to invest a little more on the product from a technology perspective. In order to achieve that CaronaBoard now has the collaboration of some experienced developers that are:
+
+@
