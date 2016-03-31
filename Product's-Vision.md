@@ -9,33 +9,36 @@ Below some core value propositions to guide product evolution:
 
 # Product Evolution
 
-##MVP 1
+## MVP 1
 The product started very simple with a board in the wall where people could give visibility to other people about their offer or need. The board was divided in 2 sections one with people advertising where they were going by car, and another section where people would advertise where they would like to go getting a ride. 
 
 
-**At this version we wanted to validate:
+**At this version we wanted to validate:**
 
-1) if there were really a good amount of people that could benefit from that
-2) if people would offer ride.**
+**1) if there were really a good amount of people that could benefit from that**
+**2) if people would offer ride.**
 
 Both hypothesis were validated due to the high number of post its at the board a few weeks after its creation.
 
-**User's feedback:** 9 people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
+**User's feedback:** Nine people in total used, and the ones who not used stated that the information was too confusing and that it was not easy to know who was giving or taking rides.
 
-MVP 2
-We improve organisation of information on the same board by creating the concept of routes. We physically organised the board the offers and requests by line. Each lines stood for a given address or region (suburb) this way ride takers and donators could see each other physically grouped. The hypothesis here was:
+## MVP 2
+We improve organisation of information on the same board by creating the concept of routes. We physically organised the board the offers and requests by line. Each lines stood for a given address or region (suburb) this way ride takers and donators could see each other physically grouped. 
 
-1) The concept of route is intuitive to people
-2) Visual information can improve usage
+**The hypothesis here were:**
+
+**1) The concept of route is intuitive to people**
+**2) Visual information can improve usage**
 
 We sort of validate that, because people said that now it was better to see, but the number of users did not increased drastically. However we got more people giving feedback and we could get valuable information.
 
 User's feedback: I simply forget to see the board.
 
-MVP 3 - Current version
-This digital version was created to validate 2 assumptions:
+## MVP 3 - Current version
 
-1) If people are reminded they will use more.
-2) Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.
+**This digital version was created to validate 2 assumptions:**
 
-So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!
+**1) If people are reminded they will use more.**
+**2) Having to go and personally ask for a ride is a blocker, specially if you are shy or do not know the person prior to the ride.**
+
+So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. **After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!**
