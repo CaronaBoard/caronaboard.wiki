@@ -45,6 +45,7 @@ This was the first version available on the web and the user group is still limi
 So far we validated well this two assumptions. For example, before advertising the board I used to give ride to around 3 people that were usually the same, they were sit next to me, and that I was proactively offering the ride. **After creating MVP3 I gave ride to more than 8 people, most of them sitting in the other side of the office, some of them I never know before!**
 
 #MVP 4 - Project just starting
+
 Now that we validate the value proposition, usage, and got some feedback to guide product's evolution it is time to invest a little more on the product from a technology perspective. In order to achieve that CaronaBoard now has the collaboration of some experienced developers that are:
 
 @andressa
@@ -55,13 +56,13 @@ Now that we validate the value proposition, usage, and got some feedback to guid
 
 We ran a first kick of meeting fi some of the team members, where we basically set the context (that gave birth to this post) and we listed the main goals and problems to be solved by MVP 4. They are listed below:
 
-Guidelines for development
+# Guidelines for development
 
-Continuous improvement: We do not aim to have the best and definitive solution. We want to use lightweight tools that will enable us be agile and gradually improve our solution and tackle real and validated problems.
+**Continuous improvement:** We do not aim to have the best and definitive solution. We want to use lightweight tools that will enable us be agile and gradually improve our solution and tackle real and validated problems.
 
-Agility & trust: we want to work in an agile fashion, so we will use the board on waffle to guide product development. Ideally we want to follow the main ideas (issues) on board (or git) but we wont be bureaucratic and close or mind for the sake of the process. If you identify minor improvements or important issues within the app, you have the freedom to go there and fix it.
+**Agility & trust:** we want to work in an agile fashion, so we will use the board on waffle to guide product development. Ideally we want to follow the main ideas (issues) on board (or git) but we wont be bureaucratic and close or mind for the sake of the process. If you identify minor improvements or important issues within the app, you have the freedom to go there and fix it.
 
-Main problems identified so far:
+# Main problems identified so far:
 
 Not sustainable manual workload: currently whenever a new person register her/himself as a ride donator (I will call them drivers from now on), I have to manually insert them into the tool and create all backstage set up (google form, scripts to send mail etc). The idea is that this can be automatised.
 
