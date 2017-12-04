@@ -25,4 +25,7 @@ _The cards will basically be created in as an issue, and will have to go through
 4. _**In QA** - issues being tested, at this stage we can also think about reviewing the coverage tests we have in place, so we can improve test coverage and app reliability_
 5. _**Waiting Deploy** - things already developed, tested and just waiting to me merged with application master trunk_
 
-_The idea is that everyone can create new card (issues) but we should talk to each other in order to prioritise issues and start doing work. Myself (Luis Mizutani) will be the Product Owner, but everyone is welcome to make suggestions and include information._
+### Considerações finais \ Final words
+A idéia é que todos possam criar items mas teremos de buscar comunicação para manter a ordem de prioriodade alinhada aos objetivos do produto.
+
+_The idea is that everyone can create new card (issues) but we should talk to each other in order to have priorities always aligned with product goals._
